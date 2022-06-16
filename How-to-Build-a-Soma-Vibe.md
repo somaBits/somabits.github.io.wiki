@@ -104,6 +104,13 @@ Finally, the V motor needs to be attached to the stripboard.
 
 Take your audio cable and separate the two wires at the tip, then expose both cores. Repeat this for the other end.  
 
+<img src="https://user-images.githubusercontent.com/34097980/174083292-6c4d0861-bcb1-44bd-a384-f60cb202b3db.jpg" width=50% height=50%>
+
+There should be two wires attached to the V motor, and two exposed wires from your audio cable. Pair them up (doesn’t matter which) and solder them together, then wrap the soldered section in tape for protection.  
+
+<img src="https://user-images.githubusercontent.com/34097980/174083658-51363f70-1ea9-4022-99b0-6f453cdf9a2d.jpg" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/34097980/174083668-f4e526f9-1424-4711-8c46-acf82d5c3cfc.jpg" width=50% height=50%>
+
 
 
 
