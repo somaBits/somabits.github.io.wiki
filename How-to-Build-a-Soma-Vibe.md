@@ -29,7 +29,7 @@
 
 # Assembly 
 
-## Step 1: Arranging the components 
+## Step 1: Arranging the Components 
 
 This will help you get an idea of how you want to space things out, how much of your stripboard you will need, and how things will fit in your container of choice. 
 
