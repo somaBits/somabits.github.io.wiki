@@ -109,7 +109,8 @@ Take your audio cable and separate the two wires at the tip, then expose both co
 There should be two wires attached to the V motor, and two exposed wires from your audio cable. Pair them up (doesn’t matter which) and solder them together, then wrap the soldered section in tape for protection.  
 
 <img src="https://user-images.githubusercontent.com/34097980/174083658-51363f70-1ea9-4022-99b0-6f453cdf9a2d.jpg" width=50% height=50%>
-<img src="https://user-images.githubusercontent.com/34097980/174083668-f4e526f9-1424-4711-8c46-acf82d5c3cfc.jpg" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/34097980/174083838-558f4b4f-e955-49d9-8cdc-aa45b4b5fd5a.jpg" width=50% height=50%>
+
 
 
 
