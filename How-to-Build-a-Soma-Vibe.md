@@ -159,6 +159,8 @@ You may choose to cut a slot for the audio cable to stick out of the container w
 
 ####
 
+## Step 8: Done!
+
 Put the lid in place, and the Soma Bit is assembled! Grab a USB cable and plug it in to test it.
 
 <img src="https://user-images.githubusercontent.com/34097980/174084623-4a678358-82db-4137-abca-1f1fbcbbef19.jpg" width=50% height=50%>
