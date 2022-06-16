@@ -4,24 +4,24 @@
 
 ## Left to Right: 
 
-* Stripboard 
+* stripboard 
 * Arduino UNO R3 
-* Vibration motor 
+* vibration motor 
 * Adafruit DRV2605L Haptic Motor Controller with pins 
-* Terminal block with two ports 
-* Audio cable 
-* Breadboard cables 
+* terminal block with two ports 
+* audio cable 
+* breadboard cables 
 * 2x 10k Ohm linear potentiometers 
-* Container (pictured here is a tupperware container, upcycle whenever possible!) 
-* Zip ties or double-sided tape (not pictured) 
+* container (pictured here is a Tupperware container, upcycle whenever possible!) 
+* zip ties or double-sided tape (not pictured) 
 
-# Tools Required 
+# Tools 
 
-* Wire cutter 
-* Wire stripper
-* Soldering iron 
-* Solder strip 
-* Third Hand 
+* wire cutter 
+* wire stripper
+* soldering iron 
+* solder strip 
+* third hand 
 * X-ACTO knife 
 * cutting mat 
 * marker 
