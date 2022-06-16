@@ -1,6 +1,6 @@
 
 # Components 
-<img src="https://user-images.githubusercontent.com/34097980/174071800-e0374812-4aaf-4722-85b4-43e35607527c.jpg" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/34097980/174071800-e0374812-4aaf-4722-85b4-43e35607527c.jpg" width=75% height=75%>
 
 ## Left to Right: 
 
@@ -60,6 +60,57 @@ Lay down wires between the soldered components and your designated power rails. 
 It can be helpful to color code your wires. Red for power and black or blue for ground is a conventional choice.
 
 <img src="https://user-images.githubusercontent.com/34097980/174077843-d71a5ef7-de5d-4f45-8b6d-14ccb1ea8ddf.jpg" width=50% height=50%>
+
+Solder in place.
+
+## Step 4: Cutting the Stripboard to Size
+
+Decide how much working space you need on the stripboard and score a line with an X-ACTO knife. 
+
+<img src="https://user-images.githubusercontent.com/34097980/174078819-7d2cb167-fdc1-477a-aca1-f7b7ae1d0d5b.jpg" width=50% height=50%> 
+
+Break off the excess. You might want to place the terminal boxes down at this point, aligning them with the tracks that are connected with the motor pins. 
+
+<img src="https://user-images.githubusercontent.com/34097980/174079249-e9beae4f-5d1a-4f6c-98fa-5313fbba0215.jpg" width=50% height=50%>
+
+## Step 5: Mounting Parts to the Container  
+
+Place the stripboard and Arduino approximately where you want them to go into your container. Use this as a guideline and mark where you need to cut into your container.  
+
+<img src="https://user-images.githubusercontent.com/34097980/174081134-095bb6c5-2432-44fb-8c0f-9553ed443be2.jpg" width=50% height=50%>
+
+There are four holes on the edges of the Arduino where you can thread zip ties through them for mounting. Alternatively, you can use double-sided tape to attach it to the container. If you decide you want your USB B port accessible without having to open a lid, make sure it’s facing out and draw a guideline to where it sits.
+
+<img src="https://user-images.githubusercontent.com/34097980/174081405-93ad19ac-de37-491f-84b1-e15dc8f372b8.jpg" width=50% height=50%>
+
+Cut and drill away!  
+
+<img src="https://user-images.githubusercontent.com/34097980/174081880-7dca3ec1-ad85-4551-8b04-eb52d3c4eb1d.jpg" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/34097980/174081905-20aeacdf-5fe9-4dbd-9ae4-e89eb164742c.jpg" width=50% height=50%>
+
+Check to make sure everything lines up and make new cuts or holes as needed. When you’re satisfied, attach the Arduino with zip ties or double-sided tape. 
+
+<img src="https://user-images.githubusercontent.com/34097980/174082256-33fe0cc9-6e46-43f3-a64c-b459906663a6.jpg" width=50% height=50%>
+
+## Step 6: Connecting the Stripboard and the Arduino 
+
+You now need to connect the components on the stripboard to the Arduino. Follow the schematic as needed. We opted for solderless wires this time around. Make sure they’re long enough to sit comfortably in the container as you want them. Solder in place. 
+
+<img src="https://user-images.githubusercontent.com/34097980/174082676-491a7151-dfa4-48c7-8bc5-5a6da88275e4.jpg" width=50% height=50%>
+
+## Step 7: Connecting the Vibration Motor  
+
+Finally, the V motor needs to be attached to the stripboard.   
+
+Take your audio cable and separate the two wires at the tip, then expose both cores. Repeat this for the other end.  
+
+
+
+
+
+
+
+
 
 
 
