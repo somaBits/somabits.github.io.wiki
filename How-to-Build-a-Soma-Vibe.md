@@ -7,7 +7,7 @@
 # Components 
 <img src="https://user-images.githubusercontent.com/34097980/174071800-e0374812-4aaf-4722-85b4-43e35607527c.jpg" width=75% height=75%>
 
-## Left to Right: 
+From left to right: 
 
 * stripboard 
 * Arduino UNO R3 
