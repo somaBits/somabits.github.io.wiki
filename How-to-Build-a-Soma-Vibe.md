@@ -4,6 +4,8 @@
 
 ## Before You Start
 
+It helps if you have a basic knowledge of soldering
+
 # Components 
 <img src="https://user-images.githubusercontent.com/34097980/174071800-e0374812-4aaf-4722-85b4-43e35607527c.jpg" width=75% height=75%>
 
@@ -28,6 +30,8 @@ From left to right:
 * wire stripper
 * soldering iron 
 * solder strip 
+* safety glasses
+* fume extractor
 * third hand 
 * X-ACTO knife 
 * cutting mat 
@@ -61,7 +65,7 @@ Next, we soldered the pins onto the driver before placing onto the stripboard. Y
 
 <img src="https://user-images.githubusercontent.com/34097980/174075559-357df074-4362-4c94-9d2a-1b0729e49c72.jpg" width=50% height=50%>
 
-Solder the driver in place.
+Solder the driver in place. Remember to wear safety goggles and solder in a well-ventilated area.
 
 ## Step 3: Power Wires 
 
