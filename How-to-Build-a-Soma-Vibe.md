@@ -33,6 +33,7 @@ From left to right:
 * cutting mat 
 * marker 
 * drill 
+* electrical tape
 
 # Assembly 
 
