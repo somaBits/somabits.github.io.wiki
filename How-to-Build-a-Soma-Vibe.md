@@ -35,6 +35,8 @@ This will help you get an idea of how you want to space things out, how much of 
 
 <img src="https://user-images.githubusercontent.com/34097980/174073670-3a34f8c9-e62e-4525-beee-1ceb311498fe.jpg" width=50% height=50%>
 
+####
+
 Remember to leave two rails free for power and ground. You may find it helpful to mark them on your board like so. 
 
 <img src="https://user-images.githubusercontent.com/34097980/174074744-27ce83c2-086d-4536-b49c-364d33c5dc4f.jpg" width=50% height=50%>
@@ -44,6 +46,8 @@ Remember to leave two rails free for power and ground. You may find it helpful t
 We went with the potentiometers first because they’re the largest thing to go on the stripboard, and their spacing affects the usability of the Soma Bit. 
 
 <img src="https://user-images.githubusercontent.com/34097980/174075179-e8d2a0e0-03b9-401f-bb1d-e61e2e7f9e24.jpg" width=50% height=50%>
+
+####
 
 Next, we soldered the pins onto the driver before placing onto the stripboard. You can use a breadboard to hold the pins in place while attaching the driver.
 
@@ -57,9 +61,13 @@ Lay down wires between the soldered components and your designated power rails. 
 
 <img src="https://user-images.githubusercontent.com/34097980/174077258-d182a706-9330-435e-b732-72f950c9c7f1.jpg" width=50% height=50%>
 
+####
+
 It can be helpful to color code your wires. Red for power and black or blue for ground is a conventional choice.
 
 <img src="https://user-images.githubusercontent.com/34097980/174077843-d71a5ef7-de5d-4f45-8b6d-14ccb1ea8ddf.jpg" width=50% height=50%>
+
+####
 
 Solder in place.
 
@@ -68,6 +76,8 @@ Solder in place.
 Decide how much working space you need on the stripboard and score a line with an X-ACTO knife. 
 
 <img src="https://user-images.githubusercontent.com/34097980/174078819-7d2cb167-fdc1-477a-aca1-f7b7ae1d0d5b.jpg" width=50% height=50%> 
+
+####
 
 Break off the excess. You might want to place the terminal boxes down at this point, aligning them with the tracks that are connected with the motor pins. 
 
@@ -79,14 +89,20 @@ Place the stripboard and Arduino approximately where you want them to go into yo
 
 <img src="https://user-images.githubusercontent.com/34097980/174081134-095bb6c5-2432-44fb-8c0f-9553ed443be2.jpg" width=50% height=50%>
 
+####
+
 There are four holes on the edges of the Arduino where you can thread zip ties through them for mounting. Alternatively, you can use double-sided tape to attach it to the container. If you decide you want your USB B port accessible without having to open a lid, make sure it’s facing out and draw a guideline to where it sits.
 
 <img src="https://user-images.githubusercontent.com/34097980/174081405-93ad19ac-de37-491f-84b1-e15dc8f372b8.jpg" width=50% height=50%>
+
+####
 
 Cut and drill away!  
 
 <img src="https://user-images.githubusercontent.com/34097980/174081880-7dca3ec1-ad85-4551-8b04-eb52d3c4eb1d.jpg" width=50% height=50%>
 <img src="https://user-images.githubusercontent.com/34097980/174081905-20aeacdf-5fe9-4dbd-9ae4-e89eb164742c.jpg" width=50% height=50%>
+
+####
 
 Check to make sure everything lines up and make new cuts or holes as needed. When you’re satisfied, attach the Arduino with zip ties or double-sided tape. 
 
@@ -106,10 +122,37 @@ Take your audio cable and separate the two wires at the tip, then expose both co
 
 <img src="https://user-images.githubusercontent.com/34097980/174083292-6c4d0861-bcb1-44bd-a384-f60cb202b3db.jpg" width=50% height=50%>
 
+####
+
 There should be two wires attached to the V motor, and two exposed wires from your audio cable. Pair them up (doesn’t matter which) and solder them together, then wrap the soldered section in tape for protection.  
 
 <img src="https://user-images.githubusercontent.com/34097980/174083658-51363f70-1ea9-4022-99b0-6f453cdf9a2d.jpg" width=50% height=50%>
 <img src="https://user-images.githubusercontent.com/34097980/174083838-558f4b4f-e955-49d9-8cdc-aa45b4b5fd5a.jpg" width=50% height=50%>
+
+####
+
+Take the other end of the audio cable and place the wires into the two terminal blocks, then tighten the screws to lock the wires in place. 
+
+<img src="https://user-images.githubusercontent.com/34097980/174084143-4c0b8a43-8b29-451e-b143-cccecdded838.jpg" width=50% height=50%>
+
+####
+
+You may choose to cut a slot for the audio cable to stick out of the container while keeping the lid locked, as we opted to do. 
+
+<img src="https://user-images.githubusercontent.com/34097980/174084350-33ea9da9-00c4-4047-bc0a-2c898001630b.jpg" width=50% height=50%>
+
+####
+
+Put the lid in place, and the Soma Bit is assembled! Grab a USB cable and plug it in to test it.
+
+<img src="https://user-images.githubusercontent.com/34097980/174084623-4a678358-82db-4137-abca-1f1fbcbbef19.jpg" width=50% height=50%>
+
+
+
+
+
+
+
 
 
 
