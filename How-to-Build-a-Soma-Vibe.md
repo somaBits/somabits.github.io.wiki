@@ -2,6 +2,10 @@
 
 ## What is a Soma Vibe?
 
+Put simply, a Soma Vibe enables you to control the pattern and intensity of a vibration motor. You may find this, along with other parts of the Soma Bits toolkit, helpful for supporting your design process. 
+
+For more in-depth coverage of the Soma Bits toolkit concept for sketching, composing, documenting, and sharing somatic experience, you can find our paper [here](https://dl.acm.org/doi/10.1145/3532106.3533510).
+
 ## Before You Start
 
 It helps if you have a basic knowledge of soldering and reading schematics.
