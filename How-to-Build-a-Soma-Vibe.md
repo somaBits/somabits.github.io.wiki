@@ -41,7 +41,7 @@ Remember to leave two rails free for power and ground. You may find it helpful t
 
 <img src="https://user-images.githubusercontent.com/34097980/174074744-27ce83c2-086d-4536-b49c-364d33c5dc4f.jpg" width=50% height=50%>
 
-## Step 2: Solder on components 
+## Step 2: Solder on Components 
 
 We went with the potentiometers first because they’re the largest thing to go on the stripboard, and their spacing affects the usability of the Soma Bit. 
 
