@@ -43,6 +43,12 @@ From left to right:
 * drill 
 * electrical tape
 
+# Schematics
+
+This schematic should give you an overview on how all components are connected.
+
+<img src="https://user-images.githubusercontent.com/103489802/174236697-202993ad-0d09-49d6-b9d1-0661b2076f9e.png" width=50% height=50%>
+
 # Assembly 
 
 ## Step 1: Arranging the Components 
