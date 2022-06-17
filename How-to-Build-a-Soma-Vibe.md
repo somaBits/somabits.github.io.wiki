@@ -18,7 +18,7 @@ It helps if you have a basic knowledge of soldering and reading schematics.
 From left to right: 
 
 * stripboard 
-* Arduino UNO R3 
+* Arduino UNO R3 (or any other Arduino compatible board)
 * vibration motor 
 * Adafruit DRV2605L Haptic Motor Controller with pins 
 * terminal block with two ports 
