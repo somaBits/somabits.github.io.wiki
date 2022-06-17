@@ -6,7 +6,7 @@
 
 ## Before You Start
 
-You should have a basic knowledge of soldering and reading schematics. When soldering, always remember to wear safety goggles work in a well-ventilated area with an extractor fan. 
+You should have a basic knowledge of soldering and reading schematics. When soldering, always remember to wear safety goggles and work in a well-ventilated area with an extractor fan. 
 
 # Components
 
