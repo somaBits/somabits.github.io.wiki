@@ -7,9 +7,9 @@
 ## Before You Start
 
 # Components
-* Arduino
+* Arduino UNO R3 (or any other Arduino compatible board)
 * motor shield
-* stripboard
+* heat pad
 * audio cable
 * wires (soldered and/or solderless)
 * 10k Ohm linear potentiometer
