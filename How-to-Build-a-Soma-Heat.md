@@ -2,9 +2,11 @@
 
 # What You Need to Know
 
-## What is a Soma Heat?
+## What is a Soma Heat-Bit?
 
 ## Before You Start
+
+You should have a basic knowledge of soldering and reading schematics. When soldering, always remember to wear safety goggles work in a well-ventilated area with an extractor fan. 
 
 # Components
 
@@ -55,7 +57,7 @@ Attach the motor shield to the Arduino by lining up the pins and pressing togeth
 
 ## Step 2: Wiring up the Potentiometer
 
-Solder a wire to each of the three ends on the potentiometer. Remember to wear safety goggles and do this in a well-ventilated area, ideally with an extractor fan. We went with black for the ground end, red for the power end, and green for the output end. 
+Solder a wire to each of the three ends on the potentiometer. We went with black for the ground end, red for the power end, and green for the output end. 
 
 <img src="https://user-images.githubusercontent.com/34097980/174315975-6d8ea087-6e17-418f-94a8-2ab5160e7e48.jpg" width=50% height=50%>
 <img src="https://user-images.githubusercontent.com/34097980/174316854-964c1d29-18dd-43fd-b217-4dceff32e4ee.jpg" width=50% height=50%>
