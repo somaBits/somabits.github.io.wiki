@@ -108,7 +108,8 @@ There are four holes on the edges of the Arduino where you can thread zip ties t
 
 Place the potentiometer dial through the hole you drilled, then secure in place by screwing in a washer and nut from the outside. 
 
-<img src="https://user-images.githubusercontent.com/34097980/174081905-20aeacdf-5fe9-4dbd-9ae4-e89eb164742c.jpg" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/34097980/174333929-930f57f3-cbbd-4b3e-acee-d6004ee2122c.jpg" width=50% height=50%>
+
 
 
 
