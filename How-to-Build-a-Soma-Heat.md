@@ -16,7 +16,7 @@ You should have a basic knowledge of soldering and reading schematics. When sold
 
 Left to right:
 
-* 12v power supply
+* 12 V power supply
 * container (pictured here is a Tupperware container, upcycle whenever possible!)
 * wires (soldered and/or solderless)
 * motor shield
