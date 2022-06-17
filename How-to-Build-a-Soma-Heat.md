@@ -86,7 +86,7 @@ Take the other end of the audio cable and place the wires into the two terminal 
 
 <img src="https://user-images.githubusercontent.com/34097980/174326033-7450ce70-a0f5-4ac8-b753-8fed646ce1a8.jpg" width=50% height=50%>
 
-## Step 4: Mounting Parts to the Container  
+## Step 5: Mounting Parts to the Container  
 
 Place the Arduino and potentiometer approximately where you them to sit in your container of choice. Use this as a guideline and mark where you need to modify your container.  
 
@@ -110,7 +110,7 @@ Place the potentiometer dial through the hole you drilled, then secure in place 
 
 <img src="https://user-images.githubusercontent.com/34097980/174333929-930f57f3-cbbd-4b3e-acee-d6004ee2122c.jpg" width=50% height=50%>
 
-## Step 5: Done!
+## Step 6: Done!
 
 <img src="https://user-images.githubusercontent.com/34097980/174334232-6fa722c2-259f-425e-9c98-76f2c0c3a0d8.jpg" width=50% height=50%>
 
