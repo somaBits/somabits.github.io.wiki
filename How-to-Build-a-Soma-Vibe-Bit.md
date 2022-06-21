@@ -48,7 +48,7 @@ From left to right:
 This schematic should give you an overview on how all components are connected on a strip board.
 **Keep in mind that this is from the top view.**
 
-<img src="https://user-images.githubusercontent.com/103489802/174732460-7edd632c-6fec-4837-ac3c-f886f150c2ab.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/103489802/174732460-7edd632c-6fec-4837-ac3c-f886f150c2ab.png" width=100% height=100%>
 
 # Assembly 
 
