@@ -43,11 +43,12 @@ From left to right:
 * drill 
 * electrical tape
 
-# Schematics
+# Schematics/Stripboard layout
 
-This schematic should give you an overview on how all components are connected.
+This schematic should give you an overview on how all components are connected on a strip board.
+**Keep in mind that this is from the top view.**
 
-<img src="https://user-images.githubusercontent.com/103489802/174236697-202993ad-0d09-49d6-b9d1-0661b2076f9e.png" width=50% height=50%>
+<img src="https://user-images.githubusercontent.com/103489802/174732460-7edd632c-6fec-4837-ac3c-f886f150c2ab.png" width=50% height=50%>
 
 # Assembly 
 
