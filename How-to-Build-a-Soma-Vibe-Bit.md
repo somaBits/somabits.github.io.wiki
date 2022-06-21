@@ -46,9 +46,15 @@ From left to right:
 # Schematics/Stripboard layout
 
 This schematic should give you an overview on how all components are connected on a strip board.
+
 **Keep in mind that this is from the top view.**
 
 <img src="https://user-images.githubusercontent.com/103489802/174732460-7edd632c-6fec-4837-ac3c-f886f150c2ab.png" width=100% height=100%>
+
+The first schematic shows the stripboard without DRV2605. Notice that the tracks are separated right in the middle.
+
+<img src="https://user-images.githubusercontent.com/103489802/174732801-acc91505-786f-4eec-9a7d-5b99bdbba1ee.png" width=100% height=100%>
+The second schematic shows the DRV2605 driver in place.
 
 # Assembly 
 
